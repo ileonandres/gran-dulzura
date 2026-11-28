@@ -4,7 +4,9 @@ body {
     color: #343a40;
     padding-top: 76px;
 }
+
 /*navbar*/
+
 .navbar {
     border-bottom: 4px solid #96d10b;
     /*background-color: #343a40;*/
@@ -235,6 +237,38 @@ section img {
 .card h5 {
     color: #ff69b4;
     font-size: 1.4rem;
+}
+
+/*Contacto*/
+
+.paso-pedido {
+    background-color: #fff;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.numero-paso {
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: #ff69b4;
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.25s ease;
+}
+
+.paso-pedido:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(255, 105, 180, 0.14);
+    border-color: rgba(255, 105, 180, 0.35);
+}
+
+.paso-pedido:hover .numero-paso {
+    transform: scale(1.06);
 }
 
 /* Footer */

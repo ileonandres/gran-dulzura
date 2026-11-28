@@ -259,41 +259,50 @@
 
     <!--Hacer pedido-->
 
-    <section class="container my-5 testimonios">
+   <section class = "container my-5">
 
-        <div class="text-center mb-4">
+        <div class = "text-center mb-4">
             <h2>¿Cómo hacer tu pedido?</h2>
             <p>Realiza tu pedido de forma rápida y sencilla.</p>
         </div>
 
-        <div class = "row g-4 text-center">
+        <div class = "row g-4">
 
             <div class = "col-md-4">
-                <div class = "card h-100">
-                    <div class = "card-body">
-                        <span class = "precio mb-2">1</span>
-                        <h4 class = "card-title fw-bold">Elegí</h4>
-                        <p class = "card-text">Explora nuestras tortas y postres disponibles.</p>
+                <a href = "#tortas" class="text-decoration-none text-reset d-block h-100">
+                    <div class = "card h-100 paso-pedido">
+                        <div class = "card-body p-4 d-flex flex-row align-items-center gap-3 text-start">
+                            <span class = "numero-paso">1</span>
+                            <div>
+                                <h4 class = "card-title fw-bold mb-1">Elegí</h4>
+                                <p class = "card-text mb-1">Explora nuestras tortas y postres disponibles.</p>
+                                <small class="fw-semibold" style="color: #ff4f9a;">Ver catálogo →</small>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class = "col-md-4">
+                <div class = "card h-100 paso-pedido">
+                    <div class = "card-body p-4 d-flex flex-row align-items-center gap-3 text-start">
+                        <span class = "numero-paso">2</span>
+                        <div>
+                            <h4 class = "card-title fw-bold mb-1">Reservá</h4>
+                            <p class = "card-text mb-0">Contáctanos para coordinar fecha y detalles.</p>
+                        </div>
                     </div>
                 </div>
             </div>
 
             <div class = "col-md-4">
-                <div class = "card h-100">
-                    <div class = "card-body">
-                        <span class = "precio mb-2">2</span>
-                        <h4 class = "card-title fw-bold">Reservá</h4>
-                        <p class = "card-text">Contáctanos para coordinar fecha y detalles.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class = "col-md-4">
-                <div class = "card h-100">
-                    <div class = "card-body">
-                        <span class = "precio mb-2">3</span>
-                        <h4 class = "card-title fw-bold">Disfrutá</h4>
-                        <p class = "card-text">Retira tu pedido o recibe entrega personalizada.</p>
+                <div class = "card h-100 paso-pedido">
+                    <div class = "card-body p-4 d-flex flex-row align-items-center gap-3 text-start">
+                        <span class = "numero-paso">3</span>
+                        <div>
+                            <h4 class = "card-title fw-bold mb-1">Disfrutá</h4>
+                            <p class = "card-text mb-0">Retira tu pedido o recibe entrega personalizada.</p>
+                        </div>
                     </div>
                 </div>
             </div>
