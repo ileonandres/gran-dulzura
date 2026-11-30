@@ -41,14 +41,52 @@
                 </li>
             </ul>
         </div>
+
+        <!-- Botón del carrito -->
+        <button class = "btn btn-outline-light ms-lg-3" type = "button" data-bs-toggle = "offcanvas" 
+            data-bs-target = "#carrito-lateral" aria-controls = "carrito-lateral">
+
+            <i class = "bi bi-cart3"></i>
+                Carrito
+            <span id = "contador-carrito" class = "badge bg-danger">0</span>
+
+        </button>
     </nav>
+
+    <!-- Carrito lateral -->
+    <div class = "offcanvas offcanvas-end"
+        tabindex = "-1"
+        id = "carrito-lateral"
+        aria-labelledby = "carrito-lateral-label">
+
+        <div class = "offcanvas-header">
+            <h5 class = "offcanvas-title" id = "carrito-lateral-label">
+                Mi pedido
+            </h5>
+
+            <button type = "button"
+                class = "btn-close"
+                data-bs-dismiss = "offcanvas"
+                aria-label = "Cerrar">
+            </button>
+        </div>
+
+        <div class = "offcanvas-body">
+
+            <p class = "text-muted text-center">
+                Todavía no agregaste productos.
+            </p>
+
+        </div>
+
+    </div>
 
     <!-- Encabezado -->
     <header id = "inicio" class = "hero text-center">
         <div class = "container">
             <h1 class = "display-4">¡Tortas artesanales para momentos especiales!</h1>
             <p class = "lead">Cumpleaños, eventos y postres hechos con dedicación.</p>
-            <a href="#tortas" class="btn btn-primary btn-lg mt-3">
+            <a href="#tortas" class = "btn btn-primary btn-lg mt-3">
                 Ver productos
             </a>
         </div>
@@ -77,9 +115,9 @@
                         <p class = "card-text">Bizcochuelo húmedo de chocolate con relleno de dulce de leche y cobertura cremosa.</p>
                         <p class = "precio">$8.500</p>
                         <button
-                            class="btn btn-primary"
-                            data-bs-toggle="modal"
-                            data-bs-target="#modalChocolate">
+                            class = "btn btn-primary"
+                            data-bs-toggle = "modal"
+                            data-bs-target = "#modalChocolate">
                             Ver detalle
                         </button>
                     </div>
